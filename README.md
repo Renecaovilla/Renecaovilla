@@ -5,3 +5,6 @@ I originally had no intention of sharing them with anyone other than my friends�
 I’m just not sure if anyone would genuinely be interested in adopting them…
 
 Besides that… I also have a few rules of my own. If anyone is interested in giving it a try, feel free to DM me on Discord.(ᵕ ó ᴗ ò)
+
+
+<img width="1290" height="1759" alt="IMG_6856" src="https://github.com/user-attachments/assets/16d46ea2-fbe7-45c7-a0c3-00c45070ee43" />
